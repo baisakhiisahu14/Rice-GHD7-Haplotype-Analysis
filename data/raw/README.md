@@ -24,5 +24,3 @@ This directory contains the original input datasets required for the Rice GHD7 H
 Raw datasets are retained in their original format.
 
 Large input files are not committed to this repository by default. Users should obtain the datasets from their authorized sources and place them in this directory before running the analysis.
-
-Do not modify the original datasets directly.
