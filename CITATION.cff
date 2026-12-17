@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as follows."
+title: "Rice OsGHD7 Haplotype Analysis"
+authors:
+  - family-names: Sahu
+    given-names: Baisakhi
+type: software
+repository-code: "https://github.com/baisakhiisahu14/Rice-GHD7-Haplotype-Analysis"
+year: 2026
