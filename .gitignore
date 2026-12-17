@@ -1,30 +1,28 @@
-.RData
+# R session files
 .Rhistory
+.RData
 .Ruserdata
+
+# RStudio files
 .Rproj.user/
-.Rproj
-.RDataTmp
+*.Rproj
 
-.Rcheck/
-.Rbuildignore
+# Raw input datasets (not included in this repository)
+data/raw/genotype.csv
+data/raw/Phenotype.txt
+data/raw/AccINFO.txt
+data/raw/transcripts.gff
+data/raw/genotypee.csv
 
-*.log
-*.tmp
-.DS_Store
-Thumbs.db
-
-data/raw/*
-!data/raw/README.md
-
-data/processed/*
-!data/processed/README.md
-
+# Generated analysis outputs
 results/figures/*
 !results/figures/README.md
 
 results/tables/*
 !results/tables/README.md
 
-*.Rout
-*.rds
-*.Rda
+# Temporary and system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
