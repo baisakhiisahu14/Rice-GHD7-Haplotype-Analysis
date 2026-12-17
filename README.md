@@ -1,88 +1,63 @@
 # Rice OsGHD7 Haplotype Analysis
 
-An R-based bioinformatics project for investigating genetic variation and haplotype diversity in the rice **OsGHD7** gene region.
+## Project Summary
 
-## Project Overview
+Rice (*Oryza sativa L.*) is a major staple crop worldwide, and understanding the genetic basis of its agronomic traits is important for crop improvement. Natural genetic variation within genes can contribute to differences in plant architecture, development, and yield-related characteristics.
 
-This repository contains an organized R workflow for analyzing SNP variation in the OsGHD7 gene region and exploring its relationship with rice phenotypic and accession information.
+This project focuses on **OsGHD7 (Grain number, plant height and heading date 7)**, a key regulatory gene involved in rice development and agronomic trait variation.
 
-The analysis uses the `geneHapR` package.
+The study investigates sequence variation within the OsGHD7 genomic region through SNP-based haplotype analysis. By identifying distinct haplotypes and examining their distribution across rice accessions, the project aims to explore the genetic diversity associated with this gene.
 
-## Objectives
+## Biological Background
 
-- Identify haplotypes from SNP genotype data.
-- Characterize haplotype diversity and frequency.
-- Visualize genetic variation across the OsGHD7 gene region.
-- Explore relationships among haplotypes using network analysis.
-- Investigate geographic distribution using accession metadata.
-- Examine associations between haplotypes and grain width.
-- Visualize linkage disequilibrium.
+**OsGHD7** is associated with the regulation of important rice agronomic traits, including:
 
-## Repository Structure
+- **Plant architecture:** Influences plant height and overall growth characteristics.
+- **Heading date:** Participates in the regulation of flowering time and photoperiod response.
+- **Grain development:** Has been associated with variation in grain number and related yield components.
 
-```text
-Rice-GHD7-Haplotype-Analysis/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── docs/
-│   ├── methodology.md
-│   ├── data_dictionary.md
-│   └── reproducibility.md
-│
-├── R/
-│   ├── 01_import_data.R
-│   ├── 02_haplotype_identification.R
-│   ├── 03_haplotype_filtering.R
-│   ├── 04_gene_model_visualization.R
-│   ├── 05_haplotype_network.R
-│   ├── 06_geographic_distribution.R
-│   ├── 07_phenotype_association.R
-│   ├── 08_linkage_disequilibrium.R
-│   └── 09_run_analysis.R
-│
-└── results/
-    ├── figures/
-    └── tables/
-```
+The gene encodes a regulatory protein involved in developmental pathways, making its natural genetic variation relevant to understanding differences among rice varieties.
 
-## Input Data
+## Research Objectives
 
-The analysis requires four input files:
+- Identify SNP-based haplotypes within the OsGHD7 genomic region.
+- Characterize genetic diversity among rice accessions.
+- Investigate relationships and distribution patterns among identified haplotypes.
+- Explore potential associations between haplotypes and grain width.
+- Examine genetic variation in the context of the OsGHD7 gene structure.
 
-| File | Purpose |
-|---|---|
-| `genotype.csv` | SNP genotype data |
-| `Phenotype.txt` | Phenotypic measurements |
-| `AccINFO.txt` | Rice accession metadata |
-| `transcripts.gff` | Gene annotation |
+## Methodology
 
-**Note:** Raw datasets are not included in this repository. Obtain them from their authorized sources and place them in `data/raw/` before running the workflow.
+The analysis uses SNP genotype data from rice accessions, together with phenotypic measurements, accession metadata, and genomic annotation.
 
-## Tools and Technologies
+The workflow involves:
 
-- R
-- geneHapR
+1. Genotype data preparation and quality handling.
+2. Haplotype identification using the `geneHapR` R package.
+3. Haplotype frequency filtering.
+4. Gene structure and variation visualization.
+5. Haplotype network construction.
+6. Geographic distribution analysis.
+7. Phenotype association analysis using grain width.
+8. Linkage disequilibrium visualization.
+
+## Biological Significance
+
+Understanding haplotype diversity in OsGHD7 can provide insight into the genetic variation underlying important rice developmental and agronomic characteristics.
+
+Comparing haplotypes across accessions may help identify patterns of genetic diversity and generate hypotheses about their potential relationship with phenotypic variation.
+
+Such analyses contribute to the broader understanding of rice genetic resources and may support future research in molecular breeding and crop improvement.
+
+## Tools
+
+- **R Programming**
+- **geneHapR**
 - SNP-based haplotype analysis
-- Population and geographic visualization
-- Phenotype association analysis
+- Genomic annotation and visualization
+- Population and phenotype analysis
 
-## Running the Analysis
+---
 
-1. Clone or download this repository.
-2. Install R and the required `geneHapR` package.
-3. Place the required input files in `data/raw/`.
-4. Open the project in RStudio.
-5. Follow the numbered scripts in the `R/` directory.
-
-See [`docs/reproducibility.md`](docs/reproducibility.md) for setup instructions.
-
-## Results
-
-The `results/` directory is reserved for figures and tables generated by the analysis. Results should be added after successfully executing and validating the workflow.
-
-## License
-
-This project is distributed under the MIT License.
+**Author:** Baisakhi Sahu  
+B.Tech Bioinformatics | Jaypee University of Information Technology
