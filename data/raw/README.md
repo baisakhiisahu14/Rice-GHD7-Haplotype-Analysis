@@ -1,26 +1,23 @@
 # Raw Data
 
-This directory contains the original input datasets required for the Rice GHD7 Haplotype Analysis project.
+This directory is intended to store the input datasets required for the OsGHD7 haplotype analysis in rice.
 
-## Input Files
+## Required Input Files
 
 | File | Description |
 |---|---|
-| `genotype.csv` | Genotypic variation data for rice accessions |
-| `transcripts.gff` | GFF genomic annotation file containing gene and transcript information |
-| `AccINFO.txt` | Accession metadata, including cultivar ID, subpopulation, country, and geographic coordinates |
-| `Phenotype.txt` | Phenotypic measurements of rice accessions |
+| `genotype.csv` | SNP genotype data for the OsGHD7 genomic region on chromosome 7. |
+| `Phenotype.txt` | Phenotypic measurements, including grain width. |
+| `AccINFO.txt` | Rice accession metadata, including subpopulation and geographic coordinates. |
+| `transcripts.gff` | Gene annotation file used for OsGHD7 gene model visualization. |
 
-## Study Information
+## Data Availability
 
-- Target gene: GHD7
-- Gene identifier: Os07g0261200
-- Chromosome: 7
-- Organism: *Oryza sativa* (rice)
-- Analysis package: geneHapR
+The original input datasets are not included in this repository.
 
-## Data Handling
+Users must obtain the required files from their respective authorized sources and place them in this directory before running the analysis scripts.
 
-Raw datasets are retained in their original format.
+## Notes
 
-Large input files are not committed to this repository by default. Users should obtain the datasets from their authorized sources and place them in this directory before running the analysis.
+- Keep the original filenames unchanged.
+- Ensure that the input files follow the expected formats.
