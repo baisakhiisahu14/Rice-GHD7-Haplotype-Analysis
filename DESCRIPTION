@@ -1,0 +1,13 @@
+Package: RiceGHD7HaplotypeAnalysis
+Title: Haplotype Analysis of the Rice GHD7 Gene
+Version: 1.0.0
+Authors@R: person("Baisakhi", "Sahu", role = c("aut", "cre"))
+Description: A reproducible R-based workflow for identifying, characterizing, visualizing, and comparing haplotypes of the rice GHD7 gene using genotype, genomic annotation, accession, and phenotypic data.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports:
+    geneHapR,
+    ggplot2,
+    dplyr,
+    readr
